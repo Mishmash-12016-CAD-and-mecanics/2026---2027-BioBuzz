@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 1.5,
+          "height": 1.95,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -485,10 +485,12 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "B4B-PH-K-S"
+    ]
   },
   "meta": {
-    "filename": "JST Brake Out boards.kicad_pro",
+    "filename": "JST4PIN - JST_3PIN.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -654,11 +656,22 @@
     "reuse_designators": true,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
-    "top_level_sheets": [],
-    "used_designators": "",
+    "top_level_sheets": [
+      {
+        "filename": "JST4PIN - JST_3PIN.kicad_sch",
+        "name": "JST4PIN - JST_3PIN",
+        "uuid": "d98d36f7-f623-4ac7-bbd8-082b927293e7"
+      }
+    ],
+    "used_designators": "CN1",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "d98d36f7-f623-4ac7-bbd8-082b927293e7",
+      "JST4PIN - JST_3PIN"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
