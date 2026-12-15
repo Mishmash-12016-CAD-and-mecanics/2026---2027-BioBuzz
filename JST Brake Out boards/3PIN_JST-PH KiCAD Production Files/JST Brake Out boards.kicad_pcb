@@ -90,7 +90,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f55f)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -131,7 +130,7 @@
 	(footprint "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 		(layer "F.Cu")
 		(uuid "f216c029-5d23-46b7-87ea-bc5f302a420d")
-		(at 149.5 124 180)
+		(at 147 125.75 180)
 		(descr "JST EH series connector, B3B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf)")
 		(tags "connector JST EH vertical")
 		(property "Reference" "JST_PH3_Exit1"
@@ -418,7 +417,7 @@
 		(pad "1" thru_hole roundrect
 			(at 0 0 180)
 			(size 1.7 1.95)
-			(drill 1.5)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.147059)
@@ -430,7 +429,7 @@
 		(pad "2" thru_hole oval
 			(at 2.5 0 180)
 			(size 1.7 1.95)
-			(drill 1.5)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(JST_PH3_Enter1-Pad2)")
@@ -441,7 +440,7 @@
 		(pad "3" thru_hole oval
 			(at 5 0 180)
 			(size 1.7 1.95)
-			(drill 1.5)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(JST_PH3_Enter1-Pad1)")
@@ -465,7 +464,7 @@
 	(footprint "Connector_JST:JST_EH_B3B-EH-A_1x03_P2.50mm_Vertical"
 		(layer "F.Cu")
 		(uuid "f5bd3176-9d9b-4018-97ac-b127ed173dcd")
-		(at 144.5 102.5)
+		(at 142 104.25)
 		(descr "JST EH series connector, B3B-EH-A (http://www.jst-mfg.com/product/pdf/eng/eEH.pdf)")
 		(tags "connector JST EH vertical")
 		(property "Reference" "JST_PH3_Enter1"
@@ -752,7 +751,7 @@
 		(pad "1" thru_hole roundrect
 			(at 0 0)
 			(size 1.7 1.95)
-			(drill 1.5)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(roundrect_rratio 0.5)
@@ -764,7 +763,7 @@
 		(pad "2" thru_hole oval
 			(at 2.5 0)
 			(size 1.7 1.95)
-			(drill 1.5)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(JST_PH3_Enter1-Pad2)")
@@ -775,7 +774,7 @@
 		(pad "3" thru_hole oval
 			(at 5 0)
 			(size 1.7 1.95)
-			(drill 1.5)
+			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(JST_PH3_Enter1-Pad3)")
@@ -796,124 +795,236 @@
 			)
 		)
 	)
-	(gr_rect
-		(start 135.5 98)
-		(end 159.5 129.5)
+	(gr_line
+		(start 139 119.25)
+		(end 139 112.25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(net "Net-(JST_PH3_Enter1-Pad1)")
+		(uuid "987fa31a-f5e4-4098-971f-2466bde55b10")
+	)
+	(gr_line
+		(start 142 104.25)
+		(end 139 112.25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(net "Net-(JST_PH3_Enter1-Pad1)")
+		(uuid "4e4f8d16-5ada-4c6d-a346-8178c1025765")
+	)
+	(gr_line
+		(start 142 125.75)
+		(end 139 119.25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(net "Net-(JST_PH3_Enter1-Pad1)")
+		(uuid "fac0c5b1-ee5c-4349-b73f-25a777382789")
+	)
+	(gr_line
+		(start 144.5 125.75)
+		(end 144.5 104.25)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(net "Net-(JST_PH3_Enter1-Pad2)")
+		(uuid "b2e76796-0603-442b-8b42-996eaa4f4162")
+	)
+	(gr_line
+		(start 147 104.25)
+		(end 150 110.75)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(net "Net-(JST_PH3_Enter1-Pad3)")
+		(uuid "af0672b9-acf0-4f45-97be-133ed6ef6df5")
+	)
+	(gr_line
+		(start 147 125.75)
+		(end 150 117.75)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(net "Net-(JST_PH3_Enter1-Pad3)")
+		(uuid "fd89c305-b6c0-4865-8bc9-3f4cb9ad3496")
+	)
+	(gr_line
+		(start 150 110.75)
+		(end 150 117.75)
+		(stroke
+			(width 1)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(net "Net-(JST_PH3_Enter1-Pad3)")
+		(uuid "f0bc4746-3b38-4dda-9c82-9dfe6b1c2838")
+	)
+	(gr_line
+		(start 129.5 110)
+		(end 129.5 120)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
+		(layer "Edge.Cuts")
+		(uuid "9b842ee7-ad09-4cba-8846-45d071f78030")
+	)
+	(gr_line
+		(start 129.5 120)
+		(end 135.008213 133.279294)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1c5704b8-ff99-42cb-a440-93053678b972")
+	)
+	(gr_circle
+		(center 134.5 115)
+		(end 137 115)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
 		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "90b3835a-36e9-4431-8e95-d5fe4bb7be80")
+		(uuid "c4665567-c873-4d97-8eed-dcf57691e2c4")
+	)
+	(gr_line
+		(start 135 96.720707)
+		(end 129.5 110)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "fead2b62-621c-47d4-9141-f7f0115e773a")
+	)
+	(gr_line
+		(start 154 96.720707)
+		(end 135 96.720707)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "88631df3-c54c-445e-9b36-974be46b1c31")
+	)
+	(gr_line
+		(start 154 96.720707)
+		(end 159.5 110)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5a82b446-2407-4d39-9b8c-a42211539a81")
+	)
+	(gr_line
+		(start 154 133.220707)
+		(end 135.008213 133.279294)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2a4d854a-273c-4ddb-ab84-293366b5f2c6")
+	)
+	(gr_circle
+		(center 154.5 115)
+		(end 157 115)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "dd2ca3c6-4aec-4c23-a0d9-565f8827c754")
+	)
+	(gr_line
+		(start 159.5 110)
+		(end 159.5 120)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "313517d9-2d51-420f-8149-b72251821391")
+	)
+	(gr_line
+		(start 159.5 120)
+		(end 154 133.220707)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ae5c4fc5-fc2d-4256-b23a-604b0fcf52e1")
 	)
 	(segment
-		(start 151 102.5)
-		(end 152 103.5)
-		(width 1.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad3)")
-		(uuid "189a9bc9-2262-44ce-8ec9-010f12a24bf4")
-	)
-	(segment
-		(start 152 103.5)
-		(end 152 122)
-		(width 2.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad3)")
-		(uuid "262e9177-3ab9-4b89-8ebb-2f4e2361938c")
-	)
-	(segment
-		(start 150 124)
-		(end 149.5 124)
+		(start 147.5 125.75)
+		(end 147 125.75)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(JST_PH3_Enter1-Pad3)")
 		(uuid "3e879eb8-d39b-42e6-8572-817af1c20fca")
 	)
-	(segment
-		(start 152 122)
-		(end 150 124)
-		(width 1.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad3)")
-		(uuid "a63add04-e1e5-4221-8c8c-8174954f8020")
-	)
-	(segment
-		(start 149.5 102.5)
-		(end 151 102.5)
-		(width 1.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad3)")
-		(uuid "e4d6a86a-923f-481d-b194-c6d265e74204")
-	)
-	(segment
-		(start 147 102.5)
-		(end 147 124)
-		(width 2.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad2)")
-		(uuid "7a64a232-900b-4cbf-b6f3-31ba1860ba74")
-	)
-	(segment
-		(start 140.5 105)
-		(end 140.6 105.1)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad1)")
-		(uuid "0689d5ad-4371-42c5-a54c-7702e5b4c316")
-	)
-	(segment
-		(start 140.5 121.5)
-		(end 143 124)
-		(width 1.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad1)")
-		(uuid "4927a3bb-fcb5-4cb5-844d-72de517a8d38")
-	)
-	(segment
-		(start 144.5 102.5)
-		(end 143 102.5)
-		(width 1.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad1)")
-		(uuid "599db9a5-8f43-4b1c-87ba-a17c844f6b94")
-	)
-	(segment
-		(start 140.6 105.1)
-		(end 140.6 121.4)
-		(width 2.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad1)")
-		(uuid "5ec8b488-7b66-4a9f-9e6f-dc9e8f6397be")
-	)
-	(segment
-		(start 143 124)
-		(end 144.5 124)
-		(width 1.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad1)")
-		(uuid "88097fcd-1657-4e4e-a92e-5a585009cc59")
-	)
-	(segment
-		(start 143 102.5)
-		(end 140.5 105)
-		(width 1.5)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad1)")
-		(uuid "9273b978-e1b3-414f-bbde-88d57f7c7834")
-	)
-	(segment
-		(start 140.6 121.4)
-		(end 140.5 121.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(JST_PH3_Enter1-Pad1)")
-		(uuid "e829c7d6-3b6f-496e-a485-a72a8e6398cc")
+	(group ""
+		(uuid "5909f613-a5b4-408a-984e-042ddb0d9985")
+		(members "3e879eb8-d39b-42e6-8572-817af1c20fca" "4e4f8d16-5ada-4c6d-a346-8178c1025765"
+			"987fa31a-f5e4-4098-971f-2466bde55b10" "af0672b9-acf0-4f45-97be-133ed6ef6df5"
+			"b2e76796-0603-442b-8b42-996eaa4f4162" "c114fdea-b93a-4144-88d2-4f2bdeab6b01"
+			"f0bc4746-3b38-4dda-9c82-9dfe6b1c2838" "fac0c5b1-ee5c-4349-b73f-25a777382789"
+			"fd89c305-b6c0-4865-8bc9-3f4cb9ad3496"
+		)
 	)
 	(group ""
 		(uuid "c114fdea-b93a-4144-88d2-4f2bdeab6b01")
 		(members "f216c029-5d23-46b7-87ea-bc5f302a420d" "f5bd3176-9d9b-4018-97ac-b127ed173dcd")
+	)
+	(group ""
+		(uuid "5be301a3-d01a-4d8e-aee6-d2e2e5057825")
+		(members "7d6fa49c-b4b9-476d-a78c-5e4d7515a54a" "a7f5601b-3709-4b71-aa63-e4eb2bdb55e7")
+	)
+	(group ""
+		(uuid "629233e7-eb06-4dda-bae6-396190b202fc")
+		(members "02941375-52fb-4fc1-a407-0363429592ef" "5be301a3-d01a-4d8e-aee6-d2e2e5057825")
+	)
+	(group ""
+		(uuid "a7f5601b-3709-4b71-aa63-e4eb2bdb55e7")
+		(members "5909f613-a5b4-408a-984e-042ddb0d9985" "e2e1e3e5-0a2d-4c18-87dc-60ca1da6f853")
+	)
+	(group ""
+		(uuid "b22b5086-5313-4f64-a092-692866740785")
+		(members "1c5704b8-ff99-42cb-a440-93053678b972" "5a82b446-2407-4d39-9b8c-a42211539a81"
+			"629233e7-eb06-4dda-bae6-396190b202fc" "ae5c4fc5-fc2d-4256-b23a-604b0fcf52e1"
+			"fead2b62-621c-47d4-9141-f7f0115e773a"
+		)
+	)
+	(group ""
+		(uuid "02941375-52fb-4fc1-a407-0363429592ef")
+		(members "2a4d854a-273c-4ddb-ab84-293366b5f2c6" "88631df3-c54c-445e-9b36-974be46b1c31")
+	)
+	(group ""
+		(uuid "7d6fa49c-b4b9-476d-a78c-5e4d7515a54a")
+		(members "313517d9-2d51-420f-8149-b72251821391" "9b842ee7-ad09-4cba-8846-45d071f78030")
+	)
+	(group ""
+		(uuid "e2e1e3e5-0a2d-4c18-87dc-60ca1da6f853")
+		(members "c4665567-c873-4d97-8eed-dcf57691e2c4" "dd2ca3c6-4aec-4c23-a0d9-565f8827c754")
 	)
 	(embedded_fonts no)
 )

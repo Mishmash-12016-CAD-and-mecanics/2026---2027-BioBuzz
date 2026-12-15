@@ -39,7 +39,7 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 1.5,
+          "drill": 1.0,
           "height": 1.95,
           "width": 1.7
         },
@@ -72,11 +72,11 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "lib_footprint_mismatch|147000000|102800000|f5bd3176-9d9b-4018-97ac-b127ed173dcd|00000000-0000-0000-0000-000000000000",
+          "lib_footprint_mismatch|144500000|104550000|f5bd3176-9d9b-4018-97ac-b127ed173dcd|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "lib_footprint_mismatch|147000000|123700000|f216c029-5d23-46b7-87ea-bc5f302a420d|00000000-0000-0000-0000-000000000000",
+          "lib_footprint_mismatch|144500000|125450000|f216c029-5d23-46b7-87ea-bc5f302a420d|00000000-0000-0000-0000-000000000000",
           ""
         ]
       ],
